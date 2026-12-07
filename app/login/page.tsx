@@ -49,7 +49,7 @@ const router = useRouter()
         </>
         <>
         <label className='left'>Password</label>
-        <input type='text'placeholder='Password'
+        <input type='password'placeholder='Password'
         className='p-2 border border-gray-300 rounded-lg mb-4
         focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent'
         value={user.password}
